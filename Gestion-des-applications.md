@@ -10,7 +10,7 @@ chaque application a installer doit être sous un fichier qui doit contenir :
 
 La procedure d'installation se fait en plusieurs étapes : 
 1. Vérification si le fichier d'installation est valide
-1.1. (Optionel) Affichage des droits demandé par l'application pour validation par l'utilisateur
+1bis. (Optionel) Affichage des droits demandé par l'application pour validation par l'utilisateur
 2. détermination d'un nom unique au niveau de l'OS qui identifie l'application de façon unique
 3. création du répertoire de l'application
 4. décompression des fichiers de l'application
