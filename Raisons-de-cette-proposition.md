@@ -15,20 +15,23 @@ Les mises à jour sont gérées de façon centralisées. cela permet que chaque 
 cela standarise les installeurs. Avec ce mecanisme, il sera plus facile de faire un programme qui s'installe sur différent os. Il y a toujours le problème des executables qui peuvent être dépendant de l'os et du CPU, mais le package qui sert à l'installation aura le même format quel que soit l'os.
 
 
-* Sécurité
+# Sécurité
 A l'installation, l'application indique les droit qu'il a besoin. Il ne pourra pas utiliser des droits qui ne sont pas déclarée.
 
 
-* Configuration
+# Configuration
 
 
-* Systemes similaires
+# Systemes similaires
 
-Microsoft store
-Android
+Microsoft store a un system similaire avec isolation des applications, et limitation des droits des applications. Le problème, c'est que cela ne fonctionne qu'avec les applications en DotNet
+
+Android a un system de droit. L'isolation entre application est moins fiable.
 
 
+# cohabitation avec des applications non compatibles
 
+Il est tout a fait possible d'avoir certaines applications qui fonctionne de façon isolé, et d'autres qui ne sont pas isolées. Cela permet de gérer progressivement le changement des applications. Les applications isolés seront sécurisé, et les autres applications ne seront pas sécurisées.
 
 
 
