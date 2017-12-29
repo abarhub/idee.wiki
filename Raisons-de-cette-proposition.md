@@ -44,6 +44,10 @@ L'application peut stocker des informations de configuration. chaque modificatio
 
 Certaines information peuvent être cryptées, notamment les mots de passe.
 
+La configuration peut être hierarchique. Par exemple, un ordinateur contient la configuration par défaut des applications dans le réseau de l'entreprise. Quand une application est démarrée, elle va récupérer sa configuration qui contiendra la configuration par défaut, ainsi que la configuration local. Cela permet par exemple de gérer de façon centralisé la configuration du proxy. Cela peut servir pour d'autres choses.
+
+Les cles de configuration peuvent être regroupé, ce qui permetrait d'ajouter un d'enlever des groupe de clés et donc d'activer ou de désactiver des fonctionnalités de l'application. 
+
 # Systemes similaires
 
 Microsoft store a un system similaire avec isolation des applications, et limitation des droits des applications. Le problème, c'est que cela ne fonctionne qu'avec les applications en DotNet
