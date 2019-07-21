@@ -7,3 +7,8 @@ Gestion des applications :
 * [Installation d'une application](Installation-application)
 
 * [Configuration d'une application](Configuration-application)
+
+* [Sécurité](Securite)
+
+* [Autre](Autre)
+

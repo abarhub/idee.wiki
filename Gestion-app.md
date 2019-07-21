@@ -8,4 +8,7 @@ Gestion des applications
 
 [Configuration d'une application](Configuration-application)
 
+[Sécurité](Securite)
+
+[Autre](Autre)
 
